@@ -7,12 +7,12 @@ IT業界における30年以上の経験（C/C++での組込み開発、技術�
 <a href="https://github.com/yabusan2-dot/yabusan2-dot/tree/main/images/real.jpg" target="_blank" rel="noopener noreferrer">現実</a>
 
 ---
-## 🌟 新着
+## 🌟 新着 PLC 制御設計・実践学習ポータル
 
 初学者や新人エンジニア向けに、PLCプログラミングの基礎から応用までをまとめた実習教材を作成しました。
 リレーシーケンスとの違いから実践的な制御課題まで、つまずきやすいポイントを整理して解説しています。
 実際のカリキュラムやサンプルプログラムはGitHubにて公開中です。
-* **リポジトリ**: (https://github.com/yabusan2-dot/PLC_Practical_Learning/README.md)
+* **リポジトリ**: (https://github.com/yabusan2-dot/blob/main/PLC_Practical_Learning/README.md)
 ---
 
 ## 📖 技術解説ドキュメント（技術Wiki）
