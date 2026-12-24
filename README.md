@@ -16,6 +16,12 @@ IT業界における30年以上の経験（C/C++での組込み開発、技術�
 リレーシーケンスとの違いから実践的な制御課題まで、つまずきやすいポイントを整理して解説しています。
 実際のカリキュラムやサンプルプログラムはGitHubにて公開中です。
 * **リポジトリ**: (https://github.com/yabusan2-dot/PLC_Practical_Learning/blob/main/README.md)
+
+## 🌟 新着 シリアル通信 実践学習シミュレーター（HTML / CSS / JavaScript）
+
+UART・RS-232C・RS-485の電圧波形や調歩同期フレーム構造を、オシロスコープ風の画面で動かしながら学べるWeb教材です。
+現場で迷いやすいクロス結線や差動配線（2線式・4線式）の図解に加え、MCプロトコル風サムチェックとMODBUS CRC-16の計算ツールも収録しました。
+* **リポジトリ**: (https://github.com/yabusan2-dot/serial_Practical_Learning/blob/main/README.md)
 ---
 
 ## 📖 技術解説ドキュメント（技術Wiki）
